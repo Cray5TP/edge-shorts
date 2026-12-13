@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edge-shorts"
+version = "0.1.0"
+description = "Script + image folder -> vertical short video with edge-tts narration, Ken Burns zoom and burned subtitles."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["edge-tts"]
+
+[project.optional-dependencies]
+test = ["pytest", "pillow"]
+
+[project.scripts]
+edge-shorts = "edge_shorts.cli:main"
+
+[tool.setuptools]
+packages = ["edge_shorts"]

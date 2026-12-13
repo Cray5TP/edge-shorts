@@ -8,3 +8,5 @@ dist/
 .env
 cache.sqlite
 out/
+*.mp4
+!assets/sample.mp4

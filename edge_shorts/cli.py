@@ -167,7 +167,7 @@ def scene_durations(raw_durations: list[float], min_seconds: float = MIN_SECONDS
 
 def wrap_caption(line: str) -> str:
     """Wrap to at most two lines, joined with the ASS line break (\\N)."""
-    parts = textwrap.wrap(line, CAPTION_WRAP_CHARS) or [line]
+    parts = textwrap.wrap(line, CAPTION_WRAP_CHARS, break_on_hyphens=False) or [line]
     if len(parts) > 2:
         parts = [parts[0], " ".join(parts[1:])]
     return r"\N".join(parts)

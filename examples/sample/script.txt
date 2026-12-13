@@ -1,0 +1,4 @@
+One command | Write one line per scene, put images in a folder, and run edge-shorts.
+Free voice | The narration comes from free Edge voices, so there is no paid API and no key.
+Ken Burns | Every image gets a slow zoom, and each scene lasts as long as its line.
+Subtitles | Captions are burned in, for nine by sixteen, sixteen by nine, or square.

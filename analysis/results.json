@@ -1,0 +1,65 @@
+{
+ "voice": "en-US-AriaNeural",
+ "scenes": 4,
+ "images": 4,
+ "script_chars": 291,
+ "cli_runs": [
+  {
+   "wall_s": 22.5,
+   "file": "run0-9x16.mp4",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 25.0,
+   "size_mb": 2.04
+  },
+  {
+   "wall_s": 19.8,
+   "file": "run1-9x16.mp4",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 25.0,
+   "size_mb": 2.04
+  },
+  {
+   "wall_s": 16.7,
+   "file": "run2-9x16.mp4",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 25.0,
+   "size_mb": 2.04
+  }
+ ],
+ "stages_3_ratios": {
+  "speak": 13.0,
+  "pad_audio": 0.4,
+  "concat_clips": 0.5,
+  "make_scene_clip": 13.6,
+  "mux": 13.6
+ },
+ "wall_3_ratios_s": 41.2,
+ "narration_s": 22.3,
+ "outputs_3_ratios": [
+  {
+   "file": "all-9x16.mp4",
+   "width": 1080,
+   "height": 1920,
+   "duration_s": 25.0,
+   "size_mb": 2.04
+  },
+  {
+   "file": "all-16x9.mp4",
+   "width": 1920,
+   "height": 1080,
+   "duration_s": 25.0,
+   "size_mb": 1.93
+  },
+  {
+   "file": "all-1x1.mp4",
+   "width": 1080,
+   "height": 1080,
+   "duration_s": 25.0,
+   "size_mb": 1.34
+  }
+ ],
+ "median_wall_s": 19.8
+}

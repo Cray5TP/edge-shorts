@@ -27,6 +27,12 @@
 
 <p align="center"><sub>샘플 7초를 줄인 미리보기예요. 25초 전체 파일은 <a href="assets/sample.mp4">assets/sample.mp4</a>(2.04 MB)예요. 입력은 <a href="examples/sample/script.txt">대본</a>과 <a href="examples/sample/pics">이미지 4장</a>이에요.</sub></p>
 
+## 전후 비교
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+왼쪽은 입력으로 준 그림 네 장이에요. 오른쪽은 그림과 대본 네 줄로 `edge-shorts`가 만든 25초 쇼츠에서 장면마다 한 프레임씩 뽑은 것으로, 내레이션과 자막, 느린 확대가 들어가 있어요. 저장소의 `assets/sample.mp4`에서 `python analysis/before_after.py`로 만들었어요.
+
 ## 🤔 왜 만들었나요
 
 대본과 이미지로 내레이션 슬라이드쇼 쇼츠를 손으로 만들려면 목소리를 녹음하거나 합성하고, 이미지마다 길이를 맞추고, 줌을 넣고, 자막을 입혀야 해요. `edge-shorts`는 유료 API 없이 입력 두 가지로 이걸 해 줘요.

@@ -27,6 +27,12 @@
 
 <p align="center"><sub>7 s of the sample, downscaled. The full 25 s file is <a href="assets/sample.mp4">assets/sample.mp4</a> (2.04 MB). Inputs: <a href="examples/sample/script.txt">script</a> and <a href="examples/sample/pics">4 images</a>.</sub></p>
 
+## Before → After
+
+<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+
+Left: the four input pictures. Right: one frame per scene from the 25 s short `edge-shorts` made from them and four script lines, with narration, captions burned in and a slow zoom. Made with `python analysis/before_after.py` from the committed `assets/sample.mp4`.
+
 ## 🤔 Why
 
 Making a narrated slideshow short by hand means recording or synthesizing voice, timing every image to its line, zooming, and burning subtitles. `edge-shorts` does it from two inputs, with no paid API:

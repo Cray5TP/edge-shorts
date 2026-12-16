@@ -27,6 +27,10 @@
 
 <p align="center"><sub>7 s of the sample, downscaled. The full 25 s file is <a href="assets/sample.mp4">assets/sample.mp4</a> (2.04 MB). Inputs: <a href="examples/sample/script.txt">script</a> and <a href="examples/sample/pics">4 images</a>.</sub></p>
 
+## 🌱 New here?
+
+A "short" is a short vertical video like the ones on YouTube Shorts, Reels or TikTok. Making one by hand means recording a voice, matching each picture to its sentence, adding a slow zoom and typing subtitles. edge-shorts does all of that for you: you give it a text file with one sentence per line and a folder of pictures, and it makes a finished video with a computer voice reading the script, slow zooms and captions. It needs no paid service, so it suits hobby creators, teachers and anyone who wants quick explainer clips. The headline **19.8 s** is how long the computer takes to produce a 25-second video: less time than a coffee break, and about as long as the video itself.
+
 ## Before → After
 
 <p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
@@ -107,6 +111,8 @@ One sample, built end to end on one PC (Windows, Python 3.12, ffmpeg N-118175, i
 <td><img src="assets/fig4.png" alt="Fig. 4 length"><br><sub><b>Fig. 4</b> Narration 22.3 s + padding is under 25 s, so scenes are stretched.</sub></td>
 </tr></table>
 
+**What good vs. bad looks like:** for build time, lower is better, and anything near the length of the video itself (here about 20 s for 25 s of video) is comfortable. A wide range between the fastest and slowest run (16.7 to 22.5 s) means network speed matters, so read it as "about 20 s". For file size, smaller is easier to upload; around 2 MB for 25 s of 1080p video is small. A video much shorter than its narration would cut the voice, so the tool always lets each scene last as long as its sentence.
+
 ## 🔬 Measure your own
 
 ```bash
@@ -138,6 +144,29 @@ pytest -q
 ```
 
 TTS is mocked, so tests are offline. The render test needs ffmpeg and is skipped without it.
+
+## 📖 Words used here
+
+- **Short / 9:16 / 16:9 / 1:1**: a short video format. The numbers are the picture's shape (width : height): 9:16 is tall like a phone, 16:9 is wide like a TV, 1:1 is square.
+- **1080x1920**: the video size in pixels (dots), width by height.
+- **TTS (text-to-speech) / edge-tts / voice**: a computer voice reading text aloud. edge-tts is a free Python tool that borrows the voices of Microsoft Edge.
+- **Narration**: the spoken voice-over.
+- **Ken Burns / zoompan**: a slow zoom or pan across a still picture so it feels alive.
+- **Burned-in subtitles**: captions drawn into the video picture itself, so they cannot be turned off.
+- **ASS / libass**: a subtitle file format and the library that draws it.
+- **ffmpeg / ffprobe / PATH**: ffmpeg is a free program that edits and converts video and audio; ffprobe measures files. PATH is the list of places the computer looks for programs.
+- **mp4 / H.264 / AAC**: a common video file type and the standard ways its picture (H.264) and sound (AAC) are squeezed.
+- **libx264 / libmp3lame**: the parts inside ffmpeg that produce H.264 video and MP3 audio.
+- **fps (30 fps)**: frames per second, how many still pictures make one second of video.
+- **BGM / ducked**: background music, and "ducked" means its volume is lowered while the voice speaks.
+- **LUT / `.cube` colour grade**: a small file that gives all frames a consistent colour look, like a photo filter.
+- **Font family / CJK / fontconfig**: the name of a typeface; CJK means Chinese, Japanese and Korean text; fontconfig is how Linux finds fonts.
+- **Backoff (3 tries with backoff)**: retrying after waiting a little longer each time when the network fails.
+- **mux**: joining the video and the sound into one file.
+- **Transparent PNG / blurred cover copy**: a picture with see-through parts, shown over a blurred, enlarged copy of itself so the background is never black.
+- **Median**: the middle value of repeated runs.
+- **Mocked / offline tests**: tests that use a pretend voice service so they run without the internet.
+- **pytest / Playwright**: a Python testing tool, and a browser-automation tool used here to redraw the figures.
 
 ## ⭐ If this helped
 

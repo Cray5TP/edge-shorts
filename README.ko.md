@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="이미지 4장과 대본으로 19.8초 만에 내레이션 쇼츠 완성 (실측)" width="100%"></p>
+<p align="center"><img src="assets/hero.ko.png" alt="이미지 4장과 대본으로 19.8초 만에 내레이션 쇼츠 완성 (실측)" width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-191919?style=flat-square" alt="MIT"></a>
@@ -21,7 +21,7 @@
 
 <p align="center"><a href="#-설치">🚀 설치</a> · <a href="#-결과">📊 결과</a> · <a href="#%EF%B8%8F-동작-방식">⚙️ 동작 방식</a> · <a href="README.md">🇺🇸 English</a></p>
 
-<p align="center"><img src="assets/results.png" alt="샘플 쇼츠에서 뽑은 프레임 4장과 시간, 파일 크기" width="100%"></p>
+<p align="center"><img src="assets/results.ko.png" alt="샘플 쇼츠에서 뽑은 프레임 4장과 시간, 파일 크기" width="100%"></p>
 
 <p align="center"><img src="assets/preview.gif" alt="샘플 쇼츠 7초 미리보기" width="30%"></p>
 
@@ -29,7 +29,7 @@
 
 ## 전후 비교
 
-<p align="center"><img src="assets/before-after.png" alt="Before and after" width="100%"></p>
+<p align="center"><img src="assets/before-after.ko.png" alt="Before and after" width="100%"></p>
 
 왼쪽은 입력으로 준 그림 네 장이에요. 오른쪽은 그림과 대본 네 줄로 `edge-shorts`가 만든 25초 쇼츠에서 장면마다 한 프레임씩 뽑은 것으로, 내레이션과 자막, 느린 확대가 들어가 있어요. 저장소의 `assets/sample.mp4`에서 `python analysis/before_after.py`로 만들었어요.
 
@@ -95,11 +95,11 @@ Windows PC 한 대(Python 3.12, ffmpeg N-118175, edge-tts용 인터넷)에서 �
 - **시간이 가는 곳**(위 3비율 실행): 목소리 13초, 켄 번즈 클립 13.6초, 자막+mux 13.6초, 오디오 패딩과 이어 붙이기 0.9초.
 
 <table><tr>
-<td width="50%"><img src="assets/fig1.png" alt="그림 1 소요 시간"><br><sub><b>그림 1</b> 명령부터 mp4까지: 한 비율 16.7–22.5초, 세 비율 41.2초.</sub></td>
-<td width="50%"><img src="assets/fig2.png" alt="그림 2 단계별 시간"><br><sub><b>그림 2</b> 목소리, 클립, mux가 각각 약 3분의 1이에요.</sub></td>
+<td width="50%"><img src="assets/fig1.ko.png" alt="그림 1 소요 시간"><br><sub><b>그림 1</b> 명령부터 mp4까지: 한 비율 16.7–22.5초, 세 비율 41.2초.</sub></td>
+<td width="50%"><img src="assets/fig2.ko.png" alt="그림 2 단계별 시간"><br><sub><b>그림 2</b> 목소리, 클립, mux가 각각 약 3분의 1이에요.</sub></td>
 </tr><tr>
-<td><img src="assets/fig3.png" alt="그림 3 파일 크기"><br><sub><b>그림 3</b> 비율별 파일 크기: 1.34–2.04 MB.</sub></td>
-<td><img src="assets/fig4.png" alt="그림 4 길이"><br><sub><b>그림 4</b> 내레이션 22.3초 + 여유가 25초보다 짧아서 장면을 늘렸어요.</sub></td>
+<td><img src="assets/fig3.ko.png" alt="그림 3 파일 크기"><br><sub><b>그림 3</b> 비율별 파일 크기: 1.34–2.04 MB.</sub></td>
+<td><img src="assets/fig4.ko.png" alt="그림 4 길이"><br><sub><b>그림 4</b> 내레이션 22.3초 + 여유가 25초보다 짧아서 장면을 늘렸어요.</sub></td>
 </tr></table>
 
 ## 🔬 직접 재보기
